@@ -1,0 +1,18 @@
+[project]
+name = "web-python-graphql"
+type = "web"
+stack = "python"
+template = "graphql"
+ci = "github"
+language = "python"
+
+[source_host]
+kind = "github"
+repo = "actionplatform-playground/web-python-graphql"
+
+[release]
+strategy = "semver"
+changelog = "conventional"
+
+[gitflow.protection]
+enforce = true
