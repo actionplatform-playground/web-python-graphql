@@ -1,6 +1,6 @@
 """web-python-graphql — Strawberry GraphQL on FastAPI."""
 
-__version__ = "0.0.0"
+__version__ = "0.1.0"
 
 from fastapi import FastAPI
 from strawberry.fastapi import GraphQLRouter
